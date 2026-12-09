@@ -1,45 +1,54 @@
-# Hi, I'm Hakesh Sri Barath G! 👋
+# Hakesh Sri Barath G
 
 ### MCA Student | Aspiring Software Developer
 
-Welcome to my GitHub profile!
+Welcome to my GitHub profile.
 
-I'm an MCA student passionate about software development and technology. I'm continuously learning programming, exploring new technologies, and building projects to improve my practical skills.
+I am a Master of Computer Applications (MCA) student interested in software development and emerging technologies. I enjoy learning programming languages, developing practical applications, and improving my problem-solving skills.
 
-### 🚀 About Me
-- 🎓 Master of Computer Applications (MCA) Student
-- 💻 Interested in Software Development
-- 🌱 Currently learning Java, Python and SQL
-- 🔍 Interested in problem-solving and application development
-- 🤝 Always ready to learn and collaborate on projects
+## About Me
 
-### 🛠️ Technical Skills
-- **Programming:** Java, Python
+- Currently pursuing Master of Computer Applications (MCA).
+- Interested in software development and application development.
+- Learning Java, Python, and SQL.
+- Exploring database management and web development.
+- Passionate about continuous learning and improving technical skills.
+
+## Technical Skills
+
+- **Programming Languages:** Java, Python
 - **Database:** SQL, MySQL
-- **Development:** Django, Android Studio
+- **Frameworks and Development:** Django, Android Studio
 - **Tools:** Git, GitHub
 
-### 📂 Featured Projects
+## Featured Projects
 
-**1. Student Attendance Management System**
-- A web-based application for managing student records and attendance.
-- Technologies: Python, Django, SQL.
+### 1. Student Attendance Management System
 
-Repository: https://github.com/hakesh280/attendance-system
+A web-based application designed to manage student information and attendance records.
 
-**2. MuseumBot – AI Museum Ticket Booking Assistant**
-- A chatbot-based museum ticket booking application.
-- Includes multilingual chatbot support, ticket booking, QR tickets and analytics.
-- Technologies: Django, JavaScript, HTML, CSS.
+**Technologies:** Python, Django, SQL
 
-Repository: https://github.com/hakesh280/Museum-Tickets-Your-AI-booking-assistant
+[View Repository](https://github.com/hakesh280/attendance-system)
 
-### 🎯 Career Objective
-Aspiring to become a Software Developer, continuously improve my technical knowledge, and contribute to meaningful software projects.
+### 2. MuseumBot – AI Museum Ticket Booking Assistant
 
-### 📫 Connect With Me
-- GitHub: https://github.com/hakesh280
-- LinkedIn: Add your LinkedIn profile URL here
+An AI-powered museum ticket booking application featuring chatbot interaction, multilingual support, ticket generation, and administrative functionality.
+
+**Technologies:** Django, JavaScript, HTML, CSS
+
+[View Repository](https://github.com/hakesh280/Museum-Tickets-Your-AI-booking-assistant)
+
+## Career Objective
+
+Aspiring to become a Software Developer, apply my technical knowledge to real-world projects, and continuously grow through learning and practical experience.
+
+## Connect With Me
+
+- **GitHub:** https://github.com/hakesh280
+- **LinkedIn:** www.linkedin.com/in/hakeshsribarathg
+
 
 ---
-*Learning, building, and growing every day! 🚀*
+
+*Committed to continuous learning and building practical solutions through technology.*
